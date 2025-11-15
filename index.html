@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Diskon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator">
+            <h1>Kalkulator Diskon</h1>
+            
+            <div class="input-group">
+                <label>Harga Awal (Rp)</label>
+                <div class="input-wrapper">
+                    <span>Rp</span>
+                    <input type="number" id="harga" value="10000000" placeholder="0">
+                </div>
+            </div>
+            
+            <div class="input-group">
+                <label>Diskon (%)</label>
+                <div class="input-wrapper">
+                    <input type="number" id="diskon" value="10" placeholder="0" min="0" max="100">
+                    <span>%</span>
+                </div>
+            </div>
+            
+            <button onclick="hitungDiskon()">Hitung</button>
+            
+            <div id="result" class="result hidden">
+                <div class="result-item">
+                    <span>Harga Awal</span>
+                    <span id="hargaAwal">Rp 0</span>
+                </div>
+                <div class="result-item">
+                    <span>Diskon</span>
+                    <span id="nilaiDiskon">Rp 0</span>
+                </div>
+                <div class="result-item final">
+                    <span>Harga Akhir</span>
+                    <span id="hargaAkhir">Rp 0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
